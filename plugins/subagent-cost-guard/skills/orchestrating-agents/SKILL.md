@@ -51,7 +51,7 @@ The default tier is `sonnet`. `haiku` is for mechanical work and `opus` for judg
 * One `opus` verifier or synthesiser behind `sonnet` workers — never `opus` workers
 * Cap concurrent `opus`/`fable` agents at 4; `haiku`/`sonnet` may use the full pool
 * `max` effort at most once per workflow, and only when correctness outranks cost
-* Haiku has the smallest context — never give it a whole-repo or whole-transcript task
+* Haiku's limits are price and fit, not context: keep it to mechanical work. A prompt over 100K tokens costs 5× more per token ($0.50 in / $2.50 out per million, against $0.10 / $0.50)
 * Ultracode raises breadth, not tier: more agents at the same tiers, not everything on `opus`
 
 ## Script before agents
