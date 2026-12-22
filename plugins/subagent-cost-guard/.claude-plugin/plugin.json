@@ -1,6 +1,6 @@
 {
   "name": "subagent-cost-guard",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Cuts subagent spend — an Agent or Workflow dispatch that would silently inherit opus or fable is blocked until it names its model tier and effort, so grep sweeps stop billing at Opus rates",
   "author": {
     "name": "Vasya Aksyonov",
